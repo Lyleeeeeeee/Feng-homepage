@@ -1,440 +1,230 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Feng Lin - Homepage</title>
-  <meta name="description" content="Feng Lin — M.S. Machine Learning at CMU. Research interests in machine learning, multimodal learning, and probability calibration.">
-  <meta name="keywords" content="academic homepage, personal website, portfolio, researcher, student">
+  <meta name="description" content="Feng Lin — Carnegie Mellon MSML graduate, incoming Machine Learning Engineer at Moloco, and machine learning researcher.">
+  <meta name="theme-color" content="#fafafa">
+  <title>Feng Lin</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
-  <script src="https://kit.fontawesome.com/a860a211d3.js" crossorigin="anonymous"></script>
-
-  <link rel="stylesheet" href="assets/css/font_sans_serif.css">
-  <link rel="stylesheet" href="assets/css/theme-luka.css">
-</head>
-<body class="theme-luka">
-  <nav class="top-nav">
-    <div class="nav-container">
-      <div class="nav-left">
-        <a href="./">Home</a>
-      </div>
-      <div class="nav-right">
-        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
-          <i class="fa-solid fa-moon"></i>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <div class="wrapper">
-    <header class="sidebar">
-      <div class="profile-card">
-        <div class="avatar-wrap">
-          <button type="button" class="image avatar avatar-interactive" id="avatarHi" aria-label="Say hello">
-            <img src="assets/img/Feng.JPEG" alt="Feng Lin">
-          </button>
-        </div>
-
-        <h1 class="site-name">Feng Lin</h1>
-        <p class="site-email">fenglin@andrew.cmu.edu<br>Pittsburgh, PA</p>
-
-        <div class="social-icons">
-          <a href="mailto:fenglin@andrew.cmu.edu" title="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="https://scholar.google.com/citations?hl=zh-CN&user=0ic1NKYAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-          <a href="https://github.com/Lyleeeeeeee" title="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/feng-lin-010045250/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <!-- <a href="https://yourblog.example.com" title="Blog"><i class="fa-solid fa-rss"></i></a> -->
-        </div>
-
-        <div class="visitor-card">
-          <div class="visitor-card-title">Visitor Map</div>
-          <div class="visitor-card-body">
-            <!-- ClustrMaps: injected by assets/js below — only one #clustrmaps may exist (widget script requirement). -->
-            <div id="clustrmaps-mount" class="clustrmaps-root"></div>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <section class="content">
-      <div class="section" id="about">
-        <h2 class="section-title">About Me</h2>
-        <div class="section-body">
-          <!-- <p>Hello! I am <strong>Your Name</strong>, a student / researcher / engineer working on topics that matter to you. This template is designed to make personal academic websites clean, readable, and easy to adapt.</p>
-          <p>You can use this section to briefly introduce your background, research interests, and current affiliations. Keep it concise and personal.</p> -->
-          <p>
-            Hello! I am <strong>Feng Lin</strong>, an M.S. student in <strong>Machine Learning</strong> at the School of Computer Science, Carnegie Mellon University (expected December 2026).
-            Previously, I received my B.S. from the University of North Carolina at Chapel Hill, double-majoring in <strong>Statistics and Analytics</strong> and <strong>Economics</strong> with a minor in Cognitive Science.
-          </p>
-          <p>
-            My research interests lie in machine learning and causal inference, 
-            with a focus on understanding model behavior under real-world challenges such as data imbalance and mismeasured treatment.
-            I have worked on topics including probability calibration in unbalanced classification, 
-            multimodal recommendation systems, and treatment effect estimation under measurement error.
-          </p>
-        </div>
-      </div>
-
-      <div class="section" id="education">
-        <h2 class="section-title">Education</h2>
-        <div class="section-body">
-
-          <!-- CMU -->
-          <div class="card timeline-item">
-            <div class="experience-item">
-              <img src="assets/img/CMU.png" class="institution-logo" alt="Carnegie Mellon University">
-              <div class="experience-content">
-                <p class="exp-title"><strong>Carnegie Mellon University</strong></p>
-                <p class="exp-period">Expected Dec 2026</p>
-                <p class="exp-detail">M.S. in Machine Learning, School of Computer Science</p>
-                <p class="exp-detail">GPA: 4.00 / 4.00</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- UNC -->
-          <div class="card timeline-item">
-            <div class="experience-item">
-              <img src="assets/img/UNC.svg.webp" class="institution-logo" alt="UNC Chapel Hill">
-              <div class="experience-content">
-                <p class="exp-title"><strong>University of North Carolina at Chapel Hill</strong></p>
-                <p class="exp-period">Aug 2021 – May 2025</p>
-                <p class="exp-detail">B.S. in Statistics and Analytics & Economics (double majors); Cognitive Science (minor)</p>
-                <p class="exp-detail">GPA: 3.99 / 4.00</p>
-                <p class="exp-detail">Undergraduate thesis — <a href="https://cdr.lib.unc.edu/concern/honors_theses/3r075827h" target="_blank" rel="noopener">Highest Honors</a></p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="section" id="experience">
-        <h2 class="section-title">Experience</h2>
-        <div class="section-body">
-          <div class="card timeline-item">
-            <div class="experience-item">
-              <img src="assets/img/moloc.webp" alt="" class="institution-logo" width="52" height="52">
-              <div class="experience-content">
-                <p class="exp-title"><strong>Moloco, Inc.</strong></p>
-                <p class="exp-period">May – Aug 2026</p>
-                <p class="exp-detail">Machine Learning Engineer Intern · Menlo Park, CA</p>
-              </div>
-            </div>
-          </div>
-          
-          <div class="card timeline-item">
-            <div class="experience-item">
-              <img src="assets/img/SWHY.png" alt="" class="institution-logo" width="52" height="52">
-              <div class="experience-content">
-                <p class="exp-title"><strong>Shenwan Hongyuan Group Co., Ltd</strong></p>
-                <p class="exp-period">May – Aug 2024</p>
-                <p class="exp-detail">Data Science Intern · Beijing, China</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="card timeline-item">
-            <div class="experience-item">
-              <img src="assets/img/Visualab_square.png" alt="" class="institution-logo" width="52" height="52">
-              <div class="experience-content">
-                <p class="exp-title"><strong>UNC VisuaLab</strong></p>
-                <p class="exp-period">Nov 2023 – Aug 2024</p>
-                <p class="exp-detail">Student Researcher · Chapel Hill, NC</p>
-              </div>
-            </div>
-          </div>
-
-          
-
-          
-        </div>
-      </div>
-
-      <div class="section" id="projects">
-        <h2 class="section-title">Projects</h2>
-        <div class="section-body">
-          <div class="card timeline-item project-card">
-            <p><strong>LLM-Augmented Retrieval for Product Recommendation</strong> (Amazon Reviews 2023)</p>
-            <p class="exp-period">Jan 2026 – Present</p>
-            <ul class="project-detail">
-              <li>Retrieval pipeline with HyDE-style hypothetical document embeddings.</li>
-              <li>Multimodal item embeddings (CLIP) + FAISS indexing.</li>
-              <li>Synthetic LLM queries from interaction history and reviews.</li>
-              <li>Evaluated with Recall@K and NDCG@K.</li>
-            </ul>
-          </div>
-          <div class="card timeline-item project-card">
-            <p><strong>Single-Hop Question Answering with Classical and Transformer-based Retrieval</strong></p>
-            <p class="exp-period">Aug – Dec 2025</p>
-            <ul class="project-detail">
-              <li>End-to-end QA benchmarking TF-IDF, BM25, sentence encoders, and BERT-family models.</li>
-              <li>Fine-tuned transformers on SQuAD 2.0 with wandb tracking.</li>
-              <li>Ablations: up to ~2.7× gains in sentence retrieval accuracy with stable end-to-end latency.</li>
-            </ul>
-          </div>
-          <div class="card timeline-item project-card">
-            <p><strong>LLM-Based Hierarchical Video Understanding for Anomaly Detection</strong></p>
-            <p class="exp-period">June – Aug 2025</p>
-            <ul class="project-detail">
-              <li>VideoTree + GPT-4 reasoning on UCF-Crime.</li>
-              <li>Improved AUC 0.742 → 0.853 with 38% fewer captions and 17% lower latency.</li>
-            </ul>
-          </div>
-          <div class="card timeline-item project-card">
-            <p><strong>Saliency Maps for Semantic Segmentation in Dashcam Images</strong></p>
-            <p class="exp-period">Aug – Dec 2024</p>
-            <ul class="project-detail">
-              <li>Combined saliency maps from CNN, GAN, and Transformer models in a U-Net pipeline.</li>
-              <li>+13.1% car-class pixel accuracy; −25% pedestrian detection variance.</li>
-            </ul>
-          </div>
-          <div class="card timeline-item project-card">
-            <p><strong>American Bar Association Legal Service Supply Shortage</strong></p>
-            <p class="exp-period">Mar 2024</p>
-            <ul class="project-detail">
-              <li>Two-stage risk ranking with LSTM, SVM, and KNN (82% recall on underserved regions).</li>
-              <li>Causality-informed feature engineering improving downstream prioritization by 27%.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="section" id="publications">
-        <h2 class="section-title">Publications</h2>
-        <div class="section-body">
-          <div class="publications">
-            <ol class="bibliography">
-              <li>
-                <div class="pub-row">
-                  <div class="pub-content">
-                    <div class="title">On Probability Estimation for Unbalanced Classification</div>
-                    <div class="author"><strong>Feng Lin</strong>, Yifan Dai, Yufeng Liu</div>
-                    <div class="periodical"><em><strong>Journal of Statistical Theory and Practice</strong></em>, Springer Nature (2026).</div>
-                    <div class="links">
-                      <a href="https://link.springer.com/article/10.1007/s42519-026-00572-5" target="_blank" rel="noopener">Springer Nature</a>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              <li>
-                <div class="pub-row">
-                  <div class="pub-content">
-                    <div class="title">Beyond MR-LATE: A Set-Identification Solution for LATE with Mismeasured Treatment</div>
-                    <div class="author"><strong>Feng Lin</strong></div>
-                    <div class="periodical"><em><strong>UNC Honor Thesis on Causal Inference</strong></em>. </div>
-                    <div class="links">
-                      <a href="https://cdr.lib.unc.edu/concern/honors_theses/3r075827h" target="_blank" rel="noopener">UNC Library</a>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              <li>
-                <div class="pub-row">
-                  <div class="pub-content">
-                    <div class="title">Striking the Right Balance: Systematic Assessment of Evaluation Method Distribution Across Contribution Types</div>
-                    <div class="author"><strong>Feng Lin</strong>, Arran Zeyu Wang, Md Dilshadur Rahman, Danielle Albers Szafir, Ghulam Jilani Quadri</div>
-                    <div class="periodical"><em><strong>BELIV Workshop</strong></em>, IEEE VIS (2024)</div>
-                    <div class="links">
-                      <a href="https://ieeexplore.ieee.org/abstract/document/10756059" target="_blank" rel="noopener">IEEE VIS</a>
-                    </div>
-                  </div>
-                </div>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </div>
-
-      <div class="section" id="awards">
-        <h2 class="section-title">Awards &amp; honors</h2>
-        <div class="section-body">
-          <div class="awards-grid">
-            <div class="award-item">
-              <span class="award-icon">🏅</span>
-              <div class="award-text"><strong>Highest Honors — <a href="https://cdr.lib.unc.edu/concern/honors_theses/3r075827h" target="_blank" rel="noopener">Undergraduate Thesis</a></strong>, UNC Chapel Hill</div>
-            </div>
-            <div class="award-item">
-              <span class="award-icon">📜</span>
-              <div class="award-text"><strong>Dean's List</strong>, UNC Chapel Hill — all eight semesters</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer class="site-footer">
-      <p>
-        &copy; 2026 Feng Lin. All rights reserved.
-        <br>
-        <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a></span>
-      </p>
-    </footer>
-  </div>
-
-  <!-- Fixed tooltip: must stay outside .sidebar so overflow doesn’t clip it. -->
-  <div class="avatar-message" id="avatarMessage" role="status" aria-live="polite" hidden></div>
-
-  <script src="assets/js/scale.fix.js"></script>
   <script>
-    (function() {
-      const themeToggle = document.getElementById('themeToggle');
-      const icon = themeToggle.querySelector('i');
-
-      var CLUSTRMAPS_SITE = 'HVWYF2PFgGFRHKYzV_s0j4i6jvtqi_41aWYsytB0HE8';
-      var LAND = 'c2714f';
-
-      function clustrmapsScriptUrl(isDark) {
-        /* co = ocean (widget container bg). Tuned to sit close to --luka-bg (#faf9f7 / #1a1917) so the map doesn’t “float” on a different plane. */
-        var co = isDark ? '1b1c1e' : 'f3f2f0';
-        var ct = isDark ? 'c9c4bc' : '5c5346';
-        var cmo = isDark ? 'f0a878' : 'a85a3a';
-        var cmn = isDark ? 'ffe8d4' : 'f2c9a8';
-        return 'https://cdn.clustrmaps.com/map_v2.js?cl=' + LAND + '&co=' + co + '&cmo=' + cmo + '&cmn=' + cmn + '&ct=' + ct + '&w=a&t=n&d=' + CLUSTRMAPS_SITE;
-      }
-
-      function destroyClustrmaps() {
-        var w = document.getElementById('clustrmaps-widget-v2');
-        if (w && w.parentNode) {
-          w.parentNode.removeChild(w);
-        }
-        var s = document.getElementById('clustrmaps');
-        if (s && s.parentNode) {
-          s.parentNode.removeChild(s);
-        }
-      }
-
-      function mountClustrmaps(isDark) {
-        destroyClustrmaps();
-        var mount = document.getElementById('clustrmaps-mount');
-        if (!mount) {
-          return;
-        }
-        var script = document.createElement('script');
-        script.type = 'text/javascript';
-        script.id = 'clustrmaps';
-        script.src = clustrmapsScriptUrl(!!isDark);
-        mount.appendChild(script);
-      }
-
-      function setTheme(isDark) {
-        document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
-        icon.classList.toggle('fa-sun', isDark);
-        icon.classList.toggle('fa-moon', !isDark);
-        localStorage.setItem('theme', isDark ? 'dark' : 'light');
-        mountClustrmaps(isDark);
-      }
-
-      const savedTheme = localStorage.getItem('theme');
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      setTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
-
-      themeToggle.addEventListener('click', function() {
-        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        setTheme(!isDark);
-      });
-
-      var AVATAR_BUBBLES = [
-        'Thanks for stopping by!😄',
-        'Hi — scroll down for the serious stuff.😌',
-        'Appreciate the click. The baselines appreciate it too.😉',
-        'When in doubt, rerun the baseline.😅',
-        'UNC → CMU: new office, same git blame.😎',
-        'Calibrating probabilities — and occasionally my sleep schedule.😴',
-        '概率校准了，作息还在梯度震荡。😵',
-        '睡觉是另一个非"秃"问题。😵‍💫',
-        'Gradient descent on life; occasional NaN in sleep.😴',
-        '谢谢来访。😊',
-        'My life will be Gradient Ascent, not Gradient Descent.😎'
-      ];
-
-      (function initPlayful() {
-        var avatarBtn = document.getElementById('avatarHi');
-        var msgEl = document.getElementById('avatarMessage');
-        var msgTimer;
-        var msgHideTimer;
-        if (avatarBtn && msgEl) {
-          function placeAvatarMessage() {
-            var r = avatarBtn.getBoundingClientRect();
-            var gap = 10;
-            /* Bubble sits to the right of the avatar, slightly below its top (upper-right area). */
-            var left = Math.round(r.right + gap);
-            var top = Math.round(r.top + r.height * 0.08);
-            msgEl.style.left = left + 'px';
-            msgEl.style.top = top + 'px';
-            requestAnimationFrame(function() {
-              var w = msgEl.offsetWidth;
-              var vw = window.innerWidth;
-              if (left + w > vw - 8) {
-                msgEl.style.left = Math.max(8, vw - w - 8) + 'px';
-              }
-            });
-          }
-
-          function syncMessagePosition() {
-            if (!msgEl.hidden) {
-              placeAvatarMessage();
-            }
-          }
-
-          window.addEventListener('resize', syncMessagePosition);
-          window.addEventListener('scroll', syncMessagePosition, true);
-
-          avatarBtn.addEventListener('click', function() {
-            avatarBtn.classList.remove('is-wiggling');
-            void avatarBtn.offsetWidth;
-            avatarBtn.classList.add('is-wiggling');
-            setTimeout(function() {
-              avatarBtn.classList.remove('is-wiggling');
-            }, 600);
-
-            clearTimeout(msgTimer);
-            clearTimeout(msgHideTimer);
-            msgEl.textContent = AVATAR_BUBBLES[Math.floor(Math.random() * AVATAR_BUBBLES.length)];
-            msgEl.hidden = false;
-            placeAvatarMessage();
-            msgEl.classList.remove('is-visible');
-            void msgEl.offsetWidth;
-            requestAnimationFrame(function() {
-              msgEl.classList.add('is-visible');
-            });
-
-            msgTimer = setTimeout(function() {
-              msgEl.classList.remove('is-visible');
-              msgHideTimer = setTimeout(function() {
-                msgEl.hidden = true;
-              }, 220);
-            }, 3200);
-          });
-        }
-      })();
-
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function(entries) {
-          entries.forEach(function(entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll('.section').forEach(function(el) {
-          observer.observe(el);
-        });
-      } else {
-        document.querySelectorAll('.section').forEach(function(el) {
-          el.classList.add('visible');
-        });
-      }
-    })();
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch (_) {}
   </script>
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <script src="assets/js/homepage.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="#about">feng lin<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Research</a>
+        <a href="#education">Education</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle light and dark mode">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+        </svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M20.6 15.3A9 9 0 0 1 8.7 3.4 9 9 0 1 0 20.6 15.3Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <aside class="profile" id="about" aria-label="Profile">
+      <div class="identity">
+        <div class="avatar-wrap">
+          <button class="portrait-button" id="avatarHi" type="button" aria-label="Say hi and reveal another little machine learning joke">
+            <img src="assets/img/feng-portrait.jpg" alt="Feng Lin" width="1000" height="667" fetchpriority="high">
+            <span class="wave" aria-hidden="true">✳</span>
+          </button>
+          <div class="sparkles" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+        </div>
+        <div class="identity-copy">
+          <h1>Feng Lin<span>.</span></h1>
+          <p class="name-subtitle">Machine Learning</p>
+          <div class="affiliation">CMU MSML ’26</div>
+          <div class="availability"><span></span> Incoming at Moloco</div>
+        </div>
+      </div>
+
+      <div class="social" aria-label="Contact and profiles">
+        <a href="mailto:fenglin@andrew.cmu.edu"><span aria-hidden="true">✉</span>Email <span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Lyleeeeeeee"><span aria-hidden="true">⌘</span>GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=0ic1NKYAAAAJ"><span aria-hidden="true">≋</span>Google Scholar <span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/feng-lin-010045250/"><span aria-hidden="true">in</span>LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <section class="hello" aria-label="Say hi">
+        <div class="hello-head">
+          <span><span class="terminal-dot" aria-hidden="true"></span> hello.py</span>
+          <button type="button" id="greetingButton" title="Run a new greeting">Run <span aria-hidden="true">▶</span></button>
+        </div>
+        <p id="greetingOutput" role="status" aria-live="polite">print("Hello, world!")</p>
+        <div class="hello-foot"><span>click my photo or run</span><span id="greetingCount">00</span></div>
+      </section>
+    </aside>
+
+    <div class="content">
+      <section class="about-section" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>I recently graduated from Carnegie Mellon University with an M.S. in Machine Learning, and will join Moloco as a full-time Machine Learning Engineer on <time datetime="2027-02-01">February 1, 2027</time>.</p>
+        <p>I work across machine learning and statistical research, with interests in recommendation, retrieval, probability calibration, and causal inference.</p>
+      </section>
+
+      <section class="content-section" id="experience" aria-labelledby="experience-heading">
+        <div class="section-heading"><h2 id="experience-heading">Experience</h2><span>01</span></div>
+        <div class="timeline">
+          <article class="entry role" data-company="moloco" data-role="full-time">
+            <img src="assets/img/moloc.webp" alt="" width="42" height="42" loading="lazy">
+            <div class="entry-body"><h3>Machine Learning Engineer</h3><p>Moloco · Full-time <span class="pill">Incoming</span></p></div>
+            <div class="entry-aside"><time datetime="2027-02-01">Feb 1, 2027</time><span>Menlo Park, CA</span></div>
+          </article>
+          <article class="entry role" data-company="moloco" data-role="internship">
+            <img src="assets/img/moloc.webp" alt="" width="42" height="42" loading="lazy">
+            <div class="entry-body"><h3>Machine Learning Engineer Intern</h3><p>Moloco · Internship</p></div>
+            <div class="entry-aside"><span>May–Aug 2026</span><span>Menlo Park, CA</span></div>
+          </article>
+          <article class="entry role">
+            <img src="assets/img/SWHY.png" alt="" width="42" height="42" loading="lazy">
+            <div class="entry-body"><h3>Data Science Intern</h3><p>Shenwan Hongyuan Group</p></div>
+            <div class="entry-aside"><span>May–Aug 2024</span><span>Beijing, China</span></div>
+          </article>
+          <article class="entry role">
+            <img src="assets/img/Visualab_square.png" alt="" width="42" height="42" loading="lazy">
+            <div class="entry-body"><h3>Student Researcher</h3><p>UNC VisuaLab</p></div>
+            <div class="entry-aside"><span>Nov 2023–Aug 2024</span><span>Chapel Hill, NC</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-heading"><h2 id="projects-heading">Projects</h2><span>02</span></div>
+        <div class="project-list">
+          <article class="project">
+            <div class="project-number" aria-hidden="true">01</div>
+            <div class="project-body">
+              <div class="project-title"><h3>Muon + TurboQuant in Needle</h3><span>Fall 2026</span></div>
+              <p class="project-context">Deep Learning Systems · 10-714</p>
+              <p>Integrated Muon optimization and packed 2/4-bit TurboQuant embedding compression into a native Needle pipeline for image retrieval. Optimized CPU data movement and evaluated training efficiency and quantization trade-offs against AdamW on CIFAR-100.</p>
+              <div class="project-bottom"><span class="result">2.06× faster to 10% P@10 · 11.83× gallery compression at 2 bits</span><span class="result-note">Paired CPU experiment; Muon 2-bit P@10 decreased by 0.57 percentage points from FP32.</span></div>
+              <div class="project-links"><span class="private-label">Code private · course project</span><a href="https://www.cs.toronto.edu/~kriz/cifar.html">Dataset ↗</a></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-number" aria-hidden="true">02</div>
+            <div class="project-body">
+              <div class="project-title"><h3>Rare Sound Presence Prediction</h3><span>Fall 2026</span></div>
+              <p class="project-context">Intermediate Deep Learning · 10-617</p>
+              <p>Developed a weakly supervised audio classification pipeline using pretrained CLAP temporal features, position-wise scoring, max pooling, and parameter-efficient projection LoRA. Compared seven models on DCASE 2017 to predict rare sound presence from clip-level labels without event timestamps.</p>
+              <div class="project-bottom"><span class="result">92.60 ± 0.80% mean test accuracy</span><span class="result-note">Projection-LoRA model · three training seeds</span></div>
+              <div class="project-links"><span class="private-label">Code private · course project</span><a href="https://dcase.community/challenge2017/task-rare-sound-event-detection">Benchmark ↗</a></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-number" aria-hidden="true">03</div>
+            <div class="project-body">
+              <div class="project-title"><h3>LLM-Augmented Retrieval for Product Recommendation</h3><span>2026</span></div>
+              <p class="project-context">Recommendation · Retrieval</p>
+              <p>Built a retrieval pipeline using HyDE-style synthetic queries, CLIP multimodal item representations, and FAISS indexing on Amazon Reviews 2023.</p>
+              <div class="project-bottom"><span class="result">Recall@K &amp; NDCG@K evaluation</span></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-number" aria-hidden="true">04</div>
+            <div class="project-body">
+              <div class="project-title"><h3>Single-Hop Question Answering</h3><span>Aug–Dec 2025</span></div>
+              <p class="project-context">NLP · Retrieval</p>
+              <p>Benchmarked TF-IDF, BM25, sentence encoders, and BERT-family models on SQuAD 2.0, including transformer fine-tuning and retrieval ablations.</p>
+              <div class="project-bottom"><span class="result">Up to ~2.7× sentence retrieval accuracy</span><span class="result-note">Stable end-to-end latency</span></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-number" aria-hidden="true">05</div>
+            <div class="project-body">
+              <div class="project-title"><h3>Hierarchical Video Understanding for Anomaly Detection</h3><span>Jun–Aug 2025</span></div>
+              <p class="project-context">Multimodal learning</p>
+              <p>Applied VideoTree and GPT-4 reasoning on UCF-Crime for efficient video anomaly detection.</p>
+              <div class="project-bottom"><span class="result">AUC 0.742 → 0.853</span><span class="result-note">38% fewer captions · 17% lower latency</span></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-number" aria-hidden="true">06</div>
+            <div class="project-body">
+              <div class="project-title"><h3>Saliency Maps for Semantic Segmentation</h3><span>Aug–Dec 2024</span></div>
+              <p class="project-context">Computer vision</p>
+              <p>Combined saliency maps from CNN, GAN, and Transformer models in a U-Net pipeline for dashcam images.</p>
+              <div class="project-bottom"><span class="result">+13.1% car-class pixel accuracy</span><span class="result-note">−25% pedestrian detection variance</span></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-number" aria-hidden="true">07</div>
+            <div class="project-body">
+              <div class="project-title"><h3>American Bar Association Legal Service Shortage</h3><span>Mar 2024</span></div>
+              <p class="project-context">ML · Social impact</p>
+              <p>Built a two-stage risk ranking approach with LSTM, SVM, and KNN, using causality-informed features to prioritize underserved regions.</p>
+              <div class="project-bottom"><span class="result">82% recall on underserved regions</span><span class="result-note">27% prioritization improvement</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="publications" aria-labelledby="research-heading">
+        <div class="section-heading"><h2 id="research-heading">Research &amp; Publication</h2><span>03</span></div>
+        <div class="publication-list">
+          <article class="publication">
+            <span class="publication-year">2026</span>
+            <div><h3><a href="https://link.springer.com/article/10.1007/s42519-026-00572-5">On Probability Estimation for Unbalanced Classification <span aria-hidden="true">↗</span></a></h3><p><strong>Feng Lin</strong>, Yifan Dai, Yufeng Liu</p><p class="venue">Journal of Statistical Theory and Practice · Springer Nature</p></div>
+          </article>
+          <article class="publication">
+            <span class="publication-year">2025</span>
+            <div><h3><a href="https://cdr.lib.unc.edu/concern/honors_theses/3r075827h">Beyond MR-LATE: A Set-Identification Solution for LATE with Mismeasured Treatment <span aria-hidden="true">↗</span></a></h3><p><strong>Feng Lin</strong></p><p class="venue">UNC Undergraduate Honors Thesis</p></div>
+          </article>
+          <article class="publication">
+            <span class="publication-year">2024</span>
+            <div><h3><a href="https://ieeexplore.ieee.org/abstract/document/10756059">Striking the Right Balance: Systematic Assessment of Evaluation Method Distribution Across Contribution Types <span aria-hidden="true">↗</span></a></h3><p><strong>Feng Lin</strong>, Arran Zeyu Wang, Md Dilshadur Rahman, Danielle Albers Szafir, Ghulam Jilani Quadri</p><p class="venue">BELIV Workshop · IEEE VIS</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="education" aria-labelledby="education-heading">
+        <div class="section-heading"><h2 id="education-heading">Education</h2><span>04</span></div>
+        <div class="timeline">
+          <article class="entry">
+            <img src="assets/img/CMU.png" alt="" width="42" height="42" loading="lazy">
+            <div class="entry-body"><h3>Carnegie Mellon University</h3><p>M.S. in Machine Learning · School of Computer Science</p><p>GPA 3.89 / 4.00</p></div>
+            <div class="entry-aside"><span>Dec 2026</span></div>
+          </article>
+          <article class="entry">
+            <img src="assets/img/UNC.svg.webp" alt="" width="42" height="42" loading="lazy">
+            <div class="entry-body"><h3>UNC–Chapel Hill</h3><p>B.S. in Statistics &amp; Analytics and Economics</p><p>Minor in Cognitive Science · GPA 3.99 / 4.00</p><p id="awards" class="education-honors"><a href="https://cdr.lib.unc.edu/concern/honors_theses/3r075827h">Undergraduate Thesis · Highest Honors ↗</a></p><p>Dean’s List · all eight semesters</p></div>
+            <div class="entry-aside"><span>Aug 2021–May 2025</span></div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+      <section class="visitor-panel" id="visitorPanel" aria-labelledby="visitor-heading">
+        <div class="visitor-title">
+          <h2 id="visitor-heading">Visitor map</h2>
+          <a href="https://clustrmaps.com/" aria-label="About ClustrMaps">↗</a>
+        </div>
+        <div id="clustrmaps-mount" class="clustrmaps-root" data-label="Live map" aria-label="Live visitor map"></div>
+        <p id="mapStatus" role="status" aria-live="polite">Live map loads from ClustrMaps.</p>
+        <button type="button" id="mapLoad">Load visitor map</button>
+        <noscript><p>The visitor map needs JavaScript.</p></noscript>
+      </section>
+      <footer class="site-footer">
+        <p>© <span id="copyrightYear">2026</span> Feng Lin · Adapted from <a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a>.</p>
+        <a href="#about">Back to top ↑</a>
+      </footer>
+  </main>
 </body>
 </html>
